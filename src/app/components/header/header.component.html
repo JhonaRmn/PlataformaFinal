@@ -1,0 +1,34 @@
+<header class="header">
+    <div class="header-container">
+    <div class="logo">
+        <span class="logo-text">Tienda</span>
+    </div>
+
+    <nav class="nav-menu">
+        <ul>
+            <li><a routerLink="/">Inicio</a></li>
+            <li><a routerLink="/shop">Tienda</a></li>
+            <li><a routerLink="/contact">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="right-actions">
+        <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+        <span class="badge">1</span>
+        </div>
+
+        <button class="login-btn" routerLink="/login">Registro</button>
+
+        <div class="dark-mode-switch">
+            <input type="checkbox" id="dark-mode-toggle" (change)="toggleDarkMode()" [checked]="isDarkMode">
+            <label for="dark-mode-toggle">
+            <span class="toggle-icon">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+            </span>
+        </label>
+    </div>
+    </div>
+</div>
+</header>
